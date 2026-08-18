@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "title": "Streamlit basics",
+    "content": "Streamlit turns Python scripts into shareable web apps using simple widget functions like st.button, st.text_input, and st.session_state for state.",
+    "tags": [
+      "streamlit",
+      "python",
+      "ui"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Knowledge graphs",
+    "content": "A knowledge graph represents entities as nodes and relationships as edges, useful for connecting notes by shared topics or tags.",
+    "tags": [
+      "knowledge-graph",
+      "graph",
+      "second-brain"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Second brain method",
+    "content": "A second brain is a personal system for capturing, organizing, and retrieving notes and ideas, often built around tagging and linking.",
+    "tags": [
+      "second-brain",
+      "productivity",
+      "notes"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Python session state",
+    "content": "st.session_state persists values across Streamlit reruns, which is essential for building chat interfaces with memory.",
+    "tags": [
+      "python",
+      "streamlit",
+      "state"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Demo note",
+    "content": "Day la note demo duoc tao thu tu Streamlit UI.",
+    "tags": [
+      "demo",
+      "test"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "linux",
+    "content": "linux embedded",
+    "tags": [
+      "build",
+      "cross compiler",
+      "driver"
+    ]
+  }
+]
